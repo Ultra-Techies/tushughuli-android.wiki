@@ -20,7 +20,7 @@ You can find a more detailed app documentation [here](https://github.com/Ultra-T
 ![screen two](https://lh3.googleusercontent.com/CAQsOVuawAqe5X8x-trBy5srmrRM0v9K8dOUN-E6_W3ntKVNaGvNSCnk06SFMWs9ka15-paX5eJ1h1GcxW_LhVhTTodyXYYst5vOaBu93ZZFs5xSnjF8oRn1r9iyP2jvnowlD7hjJguovZiiS6O0UZZGb9o67WlGizP8NOdw-vGaJhg26xDwxuvt5iUesYvTcO1ZT20519NZz2DK3qVpJ95Ppug09MX8zoihkGpI72skSj4O3USChQZxApvXcfuyAVTjynaUEjXU0gqjrg_ZWAWP2pnaTUbvE6kbMpYEyQsiVJgocY_dm1rrgQ1n8yUj6KWvOQr1PBJAZ3V4Dr7udLT_v5HEVHDr3f0G-khxC7P80-BygHCnSHcfV18WwadTdVo6aXe287QOpdXBR1McwbpKy3-_pmKc8u0ATWM5OT5FKQl6KP5Yk9whMbbQSqejxqDhW9Vz_b9cWZf5dH6NtOBsfMmOnIGq5_DGh0JX-Jvr0t_v-1IAKfuftFGdd-nnMjbkb-YhNJzT4gWlzoGqx-bYnhs8fMJNviQKS9RfxGeJX9FqSNXILTat2uDIfTUEbJzI9DEhSk7MIBpnWji10bVFp0s07FYVjlJnGi9R_IqiIUjVnZa5QHNBDINn44dpVP5L7glyWgTYqushToBzoxe24G2KnW3cDxbtl1tC2h8zqkUXTqZ7hVHUMmL5a43FS5ckBryr9S3etZ6ArknFbw=w2354-h1228-no?authuser=0)
 
 ## API Communication
-...
+We are going to use retrofit to communicate with the backend, you can find more about the end points [here](https://github.com/Ultra-Techies/backend/blob/main/endpoints/endpoints.md)
 
 ## Maintainers
 This project is mantained by:
